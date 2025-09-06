@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>无隐创新 - 官方网站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* 导航栏样式 */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+        
+        /* 主区域样式 */
+        .hero {
+            padding: 150px 0 100px;
+            text-align: center;
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* 公司介绍 */
+        .about {
+            padding: 80px 0;
+            background-color: #fff;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 36px;
+            color: #2563eb;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            height: 300px;
+            background-color: #e5e7eb;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+        }
+        
+        /* 团队介绍 */
+        .team {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .team-members {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .team-member {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+        
+        .member-image {
+            height: 250px;
+            background-color: #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+        }
+        
+        .member-info {
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .member-info h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #2563eb;
+        }
+        
+        /* 联系我们 */
+        .contact {
+            padding: 80px 0;
+            background-color: #fff;
+        }
+        
+        .contact-info {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* 页脚 */
+        footer {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">无隐创新</div>
+                <ul class="nav-links">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#about">关于我们</a></li>
+                    <li><a href="#team">团队介绍</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主视觉区域 -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>创新科技，引领未来</h1>
+            <p>无隐创新致力于为客户提供最前沿的科技解决方案，打造智能化未来</p>
+        </div>
+    </section>
+
+    <!-- 公司介绍 -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">关于我们</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>无隐创新是一家专注于科技创新与研发的公司，我们致力于将最前沿的技术转化为实用的解决方案，帮助客户在数字化时代保持竞争优势。</p>
+                    <p>我们的团队由行业资深专家组成，拥有丰富的经验和专业知识，能够为客户提供从咨询到实施的全方位服务。</p>
+                    <p>我们相信科技的力量可以改变世界，让生活更美好，让工作更高效。无隐创新，与您共创未来。</p>
+                </div>
+                <div class="about-image">
+                    <p>公司形象图片</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队介绍 -->
+    <section class="team" id="team">
+        <div class="container">
+            <h2 class="section-title">我们的团队</h2>
+            <div class="team-members">
+                <div class="team-member">
+                    <div class="member-image">Mr.C 照片</div>
+                    <div class="member-info">
+                        <h3>Mr.C</h3>
+                        <p>创始人 & CEO</p>
+                        <p>资深技术专家，拥有15年行业经验，专注于创新技术研发和战略规划。</p>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-image">Mr.Zhang 照片</div>
+                    <div class="member-info">
+                        <h3>Mr.Zhang</h3>
+                        <p>技术总监</p>
+                        <p>全栈开发专家，负责技术架构设计和团队管理，擅长解决复杂技术问题。</p>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-image">Mr.Liu 照片</div>
+                    <div class="member-info">
+                        <h3>Mr.Liu</
